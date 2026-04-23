@@ -49,7 +49,7 @@ Please visit the _[Podcast URLs Page](/urls)_ to find the urls where you can sub
 
 
 The source code for this site is on github
-at https://github.com/LearnerPrivacy/hugo-site - if you
+at https://github.com/LearnerPrivacy/website - if you
 find a mistake or want to update a page, feel free to send a pull request.
 
 -- Dr. Chuck
