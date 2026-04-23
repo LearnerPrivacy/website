@@ -1,0 +1,10 @@
+# Router for clean URLs - /about, /ims, etc.
+RewriteEngine On
+# At docroot use: RewriteBase /
+# In subdirectory (e.g. MAMP): RewriteBase /LearnerPrivacy/
+RewriteBase /LearnerPrivacy/
+
+# Don't rewrite if the request is for an existing file or directory
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php [L,QSA]
